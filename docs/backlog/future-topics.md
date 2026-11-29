@@ -17,7 +17,7 @@ Already published, do not re-propose: beavers, inventions, maple, filming & cele
 brands, language & slang, the cold, Indigenous peoples, travel, sports, weird laws,
 mythical creatures, industry & tech, Canada vs Germany, heroes, music, provinces &
 territories, birds, multiculturalism, weird place names, money, lakes, drugs & alcohol,
-Vancouver, trivia, the snack aisle, Canada at war (Lest We Forget), polar bears.
+Vancouver, trivia, the snack aisle, Canada at war (Lest We Forget), polar bears, game night.
 
 Already covered inside a published set, so dropped from here: the Great Lakes (lakes),
 aurora borealis and the Rideau Canal skateway (the cold), astronauts and Nobel laureates
@@ -35,7 +35,7 @@ Sets go out on Mondays. Dates worth aiming at:
   freeze.
 - **Mid-Nov – early Dec**: Nova Scotia cuts and ships the Boston Christmas tree; it's lit on
   Boston Common in early December. **6 Dec**: Halifax Explosion anniversary.
-- **December**: Christmas in Canada, game night, snow records.
+- **December**: Christmas in Canada, snow records.
 - **Jan – Feb**: Winterlude, Quebec Winter Carnival, ice storms (the 1998 one hit 5–10 Jan).
   **15 Feb**: Flag Day.
 - **Mid-Nov**: Grey Cup Sunday (15 Nov in 2026, so next aim is November 2027).
@@ -173,9 +173,6 @@ potato.
 
 **Space and robotics** — the Canadarm on the shuttle and its station successor; Alouette,
 making Canada the third nation with a satellite in orbit; the Avro Arrow's cancellation.
-
-**Game night** — Trivial Pursuit, dreamed up in Montreal in 1979; crokinole; Yahtzee's
-origin with a Canadian couple on their yacht; Balderdash. Good for December.
 
 **Winter machines** — Bombardier's snowmobile and the B7 snowcoach, built after roads kept
 him from getting his son to hospital; Arthur Sicard's snowblower, first sold to Montreal for its
